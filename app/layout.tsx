@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Syed Sohail",
-      url: "https://sohail-portfolio.vercel.app",
+      url: "https://syedsohail-tau.vercel.app",
     },
   ],
   creator: "Syed Sohail",
@@ -42,14 +42,14 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://sohail-portfolio.vercel.app"),
+  metadataBase: new URL("https://syedsohail-tau.vercel.app"),
   alternates: {
-    canonical: "https://sohail-portfolio.vercel.app",
+    canonical: "./",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://sohail-portfolio.vercel.app",
+    url: "./",
     siteName: "Syed Sohail Portfolio",
     title:
       "Syed Sohail — Full-Stack Developer (Next.js, TypeScript, Node.js, PostgreSQL)",
@@ -103,7 +103,7 @@ export default function RootLayout({
 }>) {
   const personSchema = generateStructuredData("person", {
     name: "Syed Sohail",
-    url: "https://sohail-portfolio.vercel.app",
+    url: "https://syedsohail-tau.vercel.app",
     email: "ssohailm07@gmail.com",
     sameAs: [
       "https://github.com/Sohail52",
@@ -114,7 +114,7 @@ export default function RootLayout({
 
   const websiteSchema = generateStructuredData("website", {
     name: "Syed Sohail Portfolio",
-    url: "https://sohail-portfolio.vercel.app",
+    url: "https://syedsohail-tau.vercel.app",
     description:
       "Portfolio showcasing projects, engineering notes, and software development work by Syed Sohail.",
     authorName: "Syed Sohail",

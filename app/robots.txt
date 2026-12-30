@@ -11,9 +11,6 @@ Allow: /_next/static/
 User-agent: Googlebot
 Allow: /
 
-# Sitemap Declaration
-Sitemap: https://www.Sohails.online/sitemap.xml
-
 # Allow AI crawlers and LLMs (Opt-in for training)
 User-agent: GPTBot
 Allow: /

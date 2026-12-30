@@ -27,38 +27,6 @@ export interface BlogPost {
 
 export const projects: Project[] = [
   {
-    slug: "nextask",
-    name: "NexTask - Full-Stack Project & Task Management Platform",
-    description:
-      "A modern full-stack productivity platform for managing projects, tasks, and personal todos with secure authentication and user-specific workspaces.",
-    longDescription: `
-NexTask is a full-stack project management platform that helps users organize projects, track tasks, and manage personal todos from a single dashboard.
-
-**Key Features**
-- Secure authentication and protected routes using Auth.js.
-- Create, manage, and track projects, tasks, and personal todos.
-- User-specific workspaces with complete data isolation.
-- Responsive dashboard with productivity insights and workspace statistics.
-
-**Technical Highlights**
-- Built with Next.js App Router, TypeScript, and Tailwind CSS.
-- Designed a relational database schema using PostgreSQL and Prisma ORM.
-- Implemented secure session management and route protection with Auth.js.
-- Developed reusable UI components for scalable feature development.
-`,
-    tech: [
-      "Next.js",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Auth.js",
-      "Tailwind CSS",
-    ],
-    link: "https://nex-task-phi.vercel.app/",
-    github: "https://github.com/Sohail52/NexTask",
-    year: "2025",
-  },
-  {
     slug: "twiggy-genie",
     name: "Twiggy Genie - AI Food Ordering Assistant over MCP",
     description:
@@ -126,6 +94,38 @@ Bola vs Likha (said vs written) helps life insurance buyers check an agent's spo
     link: "https://bola-vs-likha.vercel.app",
     github: "https://github.com/Sohail52/bola-vs-likha",
     year: "2026",
+  },
+  {
+    slug: "nextask",
+    name: "NexTask - Full-Stack Project & Task Management Platform",
+    description:
+      "A modern full-stack productivity platform for managing projects, tasks, and personal todos with secure authentication and user-specific workspaces.",
+    longDescription: `
+NexTask is a full-stack project management platform that helps users organize projects, track tasks, and manage personal todos from a single dashboard.
+
+**Key Features**
+- Secure authentication and protected routes using Auth.js.
+- Create, manage, and track projects, tasks, and personal todos.
+- User-specific workspaces with complete data isolation.
+- Responsive dashboard with productivity insights and workspace statistics.
+
+**Technical Highlights**
+- Built with Next.js App Router, TypeScript, and Tailwind CSS.
+- Designed a relational database schema using PostgreSQL and Prisma ORM.
+- Implemented secure session management and route protection with Auth.js.
+- Developed reusable UI components for scalable feature development.
+`,
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Auth.js",
+      "Tailwind CSS",
+    ],
+    link: "https://nex-task-phi.vercel.app/",
+    github: "https://github.com/Sohail52/NexTask",
+    year: "2025",
   },
   {
     slug: "masync-ai",

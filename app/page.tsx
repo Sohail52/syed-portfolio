@@ -40,21 +40,6 @@ export default function Home() {
 
   const projects = [
     {
-      name: "NexTask",
-      description:
-        "A modern full-stack productivity platform for managing projects, tasks, and personal todos from a unified dashboard. Features secure authentication, project workspaces, task prioritization, progress tracking, and user-specific data isolation with a responsive, production-ready interface.",
-      tech: [
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "Prisma",
-        "Auth.js",
-        "Tailwind CSS"
-      ],
-      link: "https://nex-task-phi.vercel.app/",
-      slug: "nextask",
-    },
-    {
       name: "Twiggy Genie",
       description:
         "An AI food-ordering assistant that finds dishes, fills the cart, and places the order after you confirm. Works through its own chat or any AI assistant over MCP, with allergen, diet, and budget rules enforced in code.",
@@ -82,6 +67,21 @@ export default function Home() {
       ],
       link: "https://bola-vs-likha.vercel.app",
       slug: "bola-vs-likha",
+    },
+    {
+      name: "NexTask",
+      description:
+        "A modern full-stack productivity platform for managing projects, tasks, and personal todos from a unified dashboard. Features secure authentication, project workspaces, task prioritization, progress tracking, and user-specific data isolation with a responsive, production-ready interface.",
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Auth.js",
+        "Tailwind CSS"
+      ],
+      link: "https://nex-task-phi.vercel.app/",
+      slug: "nextask",
     },
   ];
 
