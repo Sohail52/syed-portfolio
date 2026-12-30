@@ -14,11 +14,11 @@ export default function ProjectsPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <main className="min-h-screen">
-        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 py-20 sm:py-32">
-          <div className="flex items-center justify-between mb-16">
+        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 pt-6 pb-16 sm:py-32">
+          <div className="flex items-center justify-between mb-8 sm:mb-16">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="inline-flex items-center gap-2 max-sm:min-h-11 text-muted-foreground hover:text-foreground transition-colors duration-300"
             >
               <ChevronLeft className="w-5 h-5" />
               Back to portfolio
@@ -26,7 +26,7 @@ export default function ProjectsPage() {
             <ThemeToggle />
           </div>
 
-          <div className="space-y-12 sm:space-y-16">
+          <div className="space-y-6 sm:space-y-16">
             {/* Header */}
             <div className="space-y-4">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light">
@@ -38,10 +38,10 @@ export default function ProjectsPage() {
             </div>
 
             {/* Projects Grid */}
-            <div className="space-y-8 sm:space-y-12">
+            <div className="space-y-0 sm:space-y-12">
               {projects.map((project) => (
                 <Link key={project.slug} href={`/projects/${project.slug}`}>
-                  <article className="group p-6 my-6 border-b border-border rounded-lg hover:border-muted-foreground/50 hover:shadow-lg transition-all duration-500 cursor-pointer">
+                  <article className="group p-6 my-6 max-sm:px-0 max-sm:my-0 border-b border-border max-sm:rounded-none rounded-lg hover:border-muted-foreground/50 hover:shadow-lg transition-all duration-500 cursor-pointer">
                     <div className="space-y-4">
                       <div className="flex items-start justify-between gap-4">
                         <div className="space-y-2 flex-1">

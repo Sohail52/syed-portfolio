@@ -7,8 +7,8 @@ import React from "react";
 
 export default function ThoughtsList({ posts }: { posts: any[] }) {
   return (
-    <div className="space-y-12 sm:space-y-16">
-      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+    <div className="space-y-8 sm:space-y-16">
+      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 sm:gap-4">
         <h2 className="text-3xl sm:text-4xl font-medium">Featured Posts</h2>
         <div className="text-sm text-muted-foreground font-mono">
           RECENT WRITINGS
@@ -20,7 +20,7 @@ export default function ThoughtsList({ posts }: { posts: any[] }) {
           <Link
             key={index}
             href={`/blog/${post.slug}`}
-            className="group p-6 sm:p-8 border border-border rounded-lg hover:border-muted-foreground/50 transition-all duration-500 hover:shadow-lg cursor-pointer"
+            className="group p-5 sm:p-8 border border-border rounded-lg hover:border-muted-foreground/50 transition-all duration-500 hover:shadow-lg cursor-pointer"
           >
             <div className="space-y-4">
               <div className="flex items-center justify-between text-xs text-muted-foreground font-mono">
@@ -28,7 +28,7 @@ export default function ThoughtsList({ posts }: { posts: any[] }) {
                 <span>{post.readTime}</span>
               </div>
 
-              <h3 className="text-lg sm:text-xl font-medium group-hover:text-muted-foreground transition-colors duration-300 line-clamp-2 text-ellipsis">
+              <h3 className="text-lg sm:text-xl font-medium group-hover:text-muted-foreground transition-colors duration-300 line-clamp-3 sm:line-clamp-2 text-ellipsis">
                 {post.title}
               </h3>
 
@@ -62,7 +62,7 @@ export default function ThoughtsList({ posts }: { posts: any[] }) {
           <TooltipTrigger asChild>
             <Link
               href="/blog"
-              className="px-4 py-2 bg-accent border border-border rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center gap-2"
+              className="max-sm:min-h-11 px-4 py-2 bg-accent border border-border rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center gap-2"
             >
               More Blogs
               <ArrowUpRight className="w-4 h-4" />

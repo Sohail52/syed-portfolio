@@ -6,7 +6,7 @@ import React from "react";
 
 export default function ConnectSection({ socials }: { socials: any[] }) {
   return (
-    <div className="grid lg:grid-cols-2 gap-12 sm:gap-16">
+    <div className="grid lg:grid-cols-2 gap-8 sm:gap-16">
       <div className="space-y-6 sm:space-y-8">
         <h2 className="text-3xl sm:text-4xl font-medium">Let's Connect</h2>
 
@@ -19,7 +19,7 @@ export default function ConnectSection({ socials }: { socials: any[] }) {
           <div className="space-y-4">
             <Link
               href="mailto:ssohailm07@gmail.com"
-              className="group flex items-center gap-3 text-foreground hover:text-muted-foreground transition-colors duration-300"
+              className="group flex items-center gap-3 max-sm:min-h-11 text-foreground hover:text-muted-foreground transition-colors duration-300"
             >
               <span className="text-base sm:text-lg">
                 ssohailm07@gmail.com
@@ -45,7 +45,7 @@ export default function ConnectSection({ socials }: { socials: any[] }) {
       <div className="space-y-6 sm:space-y-8">
         <div className="text-sm text-muted-foreground font-mono">ELSEWHERE</div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
           {socials.map((social) => (
             <Tooltip key={social.name}>
               <TooltipTrigger asChild>

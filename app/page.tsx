@@ -4,6 +4,7 @@ import FooterMain from "@/components/home/FooterMain";
 import HeaderIntro from "@/components/home/HeaderIntro";
 import HomeClient from "@/components/home/HomeClient";
 import JobItem from "@/components/home/JobItem";
+import MobileNav from "@/components/home/MobileNav";
 import ProjectsList from "@/components/home/ProjectsList";
 import ThoughtsList from "@/components/home/ThoughtsList";
 
@@ -122,15 +123,16 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground relative">
       <HomeClient />
+      <MobileNav />
 
       <main className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16">
-        <header id="intro" className="min-h-screen flex items-center">
+        <header id="intro" className="min-h-screen max-sm:min-h-svh max-sm:pt-12 max-sm:pb-28 flex items-center">
           <HeaderIntro />
         </header>
 
-        <section id="work" className="min-h-screen py-20 sm:py-32">
-          <div className="space-y-12 sm:space-y-16">
-            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+        <section id="work" className="min-h-screen max-sm:min-h-0 py-12 sm:py-32">
+          <div className="space-y-6 sm:space-y-16">
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 sm:gap-4">
               <h2 className="text-3xl sm:text-4xl font-medium">
                 Experience
               </h2>
@@ -139,9 +141,9 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="space-y-8 sm:space-y-12">
+            <div className="space-y-2 sm:space-y-12">
               {jobs.map((job, index) => (
-                <div key={index} className="space-y-8 sm:space-y-12">
+                <div key={index} className="space-y-2 sm:space-y-12">
                   <JobItem job={job} index={index} />
                 </div>
               ))}
@@ -151,19 +153,19 @@ export default function Home() {
 
         <section
           id="projects"
-          className="min-h-screen py-20 sm:py-32 lg:opacity-15"
+          className="min-h-screen max-sm:min-h-0 py-12 sm:py-32 lg:opacity-15"
         >
           <ProjectsList projects={projects} />
         </section>
 
         <section
           id="thoughts"
-          className="min-h-screen py-20 sm:py-32 lg:opacity-15"
+          className="min-h-screen max-sm:min-h-0 py-12 sm:py-32 lg:opacity-15"
         >
           <ThoughtsList posts={thoughts} />
         </section>
 
-        <section id="connect" className="py-20 sm:py-32">
+        <section id="connect" className="py-12 sm:py-32">
           <ConnectSection socials={socials} />
         </section>
 

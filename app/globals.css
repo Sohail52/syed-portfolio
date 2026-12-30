@@ -121,8 +121,12 @@
 }
 
 @layer utilities {
-  .animate-fade-in-up {
-    animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  /* Desktop only: on small screens sections are already visible when this
+     class is added, so the animation would make them blink while scrolling. */
+  @media (width >= 64rem) {
+    .animate-fade-in-up {
+      animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
   }
 
   @keyframes fade-in-up {

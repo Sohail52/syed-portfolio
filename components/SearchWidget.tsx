@@ -68,7 +68,7 @@ export default function SearchWidget() {
                 }}
                 onFocus={() => setOpen(true)}
                 placeholder="Search posts — try “devops”, “redis”, or tags"
-                className="flex-1 bg-transparent text-foreground placeholder:text-muted-foreground text-sm outline-none"
+                className="flex-1 min-w-0 text-ellipsis bg-transparent text-foreground placeholder:text-muted-foreground max-sm:h-7 text-base sm:text-sm outline-none"
                 aria-label="Search blog posts"
                 autoComplete="off"
               />
@@ -81,7 +81,7 @@ export default function SearchWidget() {
                     setDebounced("");
                     setOpen(false);
                   }}
-                  className="ml-2 p-1 rounded-full text-muted-foreground hover:text-foreground transition-colors"
+                  className="ml-2 p-1 max-sm:p-2.5 max-sm:-my-2 max-sm:-mr-2 rounded-full text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -105,7 +105,7 @@ export default function SearchWidget() {
 
         {/* Results dropdown */}
         {open && (
-          <div className="absolute left-0 right-0 mt-2 bg-popover border border-border rounded-lg shadow-md overflow-hidden max-h-64">
+          <div className="absolute left-0 right-0 mt-2 bg-popover border border-border rounded-lg shadow-md overflow-x-hidden overflow-y-auto z-10 max-h-64 max-sm:max-h-80">
             <div className="divide-y divide-border">
               {debounced && results.length === 0 && (
                 <div className="px-4 py-3 text-sm text-muted-foreground">
@@ -120,11 +120,11 @@ export default function SearchWidget() {
                   onClick={() => setOpen(false)}
                 >
                   <div className="px-4 py-3 hover:bg-accent/5 transition-colors cursor-pointer">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       <h3 className="text-sm font-medium text-foreground">
                         {r.title}
                       </h3>
-                      <time className="text-xs text-muted-foreground font-mono">
+                      <time className="shrink-0 text-xs text-muted-foreground font-mono">
                         {r.date}
                       </time>
                     </div>

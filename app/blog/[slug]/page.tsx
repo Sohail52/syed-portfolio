@@ -47,11 +47,11 @@ export default function BlogPostPage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
 
-        <div className="max-w-3xl mx-auto px-6 sm:px-8 lg:px-16 py-20 sm:py-32">
-          <div className="flex items-center justify-between mb-12">
+        <div className="max-w-3xl mx-auto px-6 sm:px-8 lg:px-16 pt-6 pb-16 sm:py-32">
+          <div className="flex items-center justify-between mb-8 sm:mb-12">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="inline-flex items-center gap-2 max-sm:min-h-11 text-muted-foreground hover:text-foreground transition-colors duration-300"
             >
               <svg
                 className="w-4 h-4"
@@ -75,15 +75,15 @@ export default function BlogPostPage({
             {/* Header */}
             <div className="space-y-6">
               <div className="space-y-4">
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light leading-tight">
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-light leading-tight">
                   {post.title}
                 </h1>
 
-                <div className="flex flex-col sm:flex-row sm:items-center gap-4 text-sm text-muted-foreground font-mono">
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:gap-4 text-xs sm:text-sm text-muted-foreground font-mono">
                   <span>{post.date}</span>
-                  <span className="hidden sm:block">•</span>
+                  <span className="block">•</span>
                   <span>{post.readTime} read</span>
-                  <span className="hidden sm:block">•</span>
+                  <span className="block">•</span>
                   <span>Syed Sohail</span>
                 </div>
               </div>

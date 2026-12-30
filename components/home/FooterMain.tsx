@@ -19,8 +19,8 @@ export default function FooterMain() {
   };
 
   return (
-    <footer className="py-12 sm:py-16 border-t border-border">
-      <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 sm:gap-8">
+    <footer className="py-8 sm:py-16 max-lg:pb-28 border-t border-border">
+      <div className="flex flex-col max-sm:flex-row lg:flex-row justify-between items-start max-sm:items-center lg:items-center gap-6 sm:gap-8">
         <div className="space-y-2">
           <div className="text-sm text-muted-foreground">
             © 2026 Syed Sohail. All rights reserved.

@@ -6,7 +6,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "../ui/tooltip";
 
 export default function HeaderIntro() {
   return (
-    <div className="grid lg:grid-cols-5 gap-12 sm:gap-16 w-full">
+    <div className="grid lg:grid-cols-5 gap-8 sm:gap-16 w-full">
       <div className="lg:col-span-3 space-y-6 sm:space-y-8">
         <div className="space-y-3 sm:space-y-2">
           <div className="text-sm text-muted-foreground font-mono tracking-wider">
@@ -22,11 +22,11 @@ export default function HeaderIntro() {
             Software Developer building fast and scalable digital products using{" "}
             <span className="text-foreground">Next.js</span>,{" "}
             <span className="text-foreground">TypeScript</span>,{" "}
-            <span className="text-foreground">Node.js</span>,and{" "}
+            <span className="text-foreground">Node.js</span>, and{" "}
             <span className="text-foreground">PostgreSQL</span>.
             <Tooltip>
               <TooltipTrigger asChild>
-                <Link href="/about-me" className="underline ml-1 text-sm">
+                <Link href="/about-me" className="underline ml-1 text-sm max-sm:block max-sm:w-fit max-sm:ml-0 max-sm:py-2">
                   Learn more about me.
                 </Link>
               </TooltipTrigger>
@@ -36,12 +36,15 @@ export default function HeaderIntro() {
             </Tooltip>
           </p>
 
-          <div className="flex flex-row sm:items-center gap-3 sm:gap-4 text-sm text-muted-foreground">
+          <div className="flex flex-row items-center gap-3 sm:gap-4 text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
               <Tooltip>
                 <TooltipTrigger asChild>
-                  <Link href={"mailto:ssohailm07@gmail.com"}>
+                  <Link
+                    href={"mailto:ssohailm07@gmail.com"}
+                    className="max-sm:py-3"
+                  >
                     Software Developer for Hire
                   </Link>
                 </TooltipTrigger>
@@ -60,7 +63,7 @@ export default function HeaderIntro() {
                   href="https://drive.google.com/file/d/1nEX99OeR8La0pliXGKQGkkXFakUETL-X/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 px-4 py-2 bg-foreground rounded-lg hover:border-muted-foreground/50 text-sm text-background transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2"
+                  className="flex-1 max-sm:min-h-11 px-4 py-2 bg-foreground rounded-lg hover:border-muted-foreground/50 text-sm text-background transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2"
                 >
                   <FileText className="w-4 h-4" />
                   Resume
@@ -73,7 +76,7 @@ export default function HeaderIntro() {
               <TooltipTrigger asChild>
                 <Link
                   href="/projects"
-                  className="flex-1 px-4 py-2 rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2 bg-accent"
+                  className="flex-1 max-sm:min-h-11 px-4 py-2 rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2 bg-accent"
                 >
                   <Github className="w-4 h-4" />
                   Projects
@@ -86,11 +89,10 @@ export default function HeaderIntro() {
               <TooltipTrigger asChild>
                 <Link
                   href="/blog"
-                  className="max-sm:hidden flex-1 px-4 py-2 bg-foreground/5 backdrop-blur-xl border border-border rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2"
+                  className="max-sm:basis-full max-sm:min-h-11 flex-1 px-4 py-2 bg-foreground/5 backdrop-blur-xl border border-border rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center justify-center gap-2"
                 >
                   <File className="w-4 h-4" />
                   Read Blogs
-                  <span className="sm:hidden">/ Articles</span>
                 </Link>
               </TooltipTrigger>
               <TooltipContent side="top">Browse blog posts</TooltipContent>
@@ -138,7 +140,7 @@ export default function HeaderIntro() {
         </div>
       </div> */}
 
-      <div className="lg:col-span-2 flex flex-col justify-end space-y-6 sm:space-y-8 mt-8 lg:mt-0">
+      <div className="lg:col-span-2 flex flex-col justify-end space-y-6 sm:space-y-8 sm:mt-8 lg:mt-0">
         <div className="space-y-4">
           <div className="text-sm text-muted-foreground font-mono">
             WHAT I DO

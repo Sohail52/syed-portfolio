@@ -32,7 +32,7 @@ export default function JobItem({ job, index }: { job: any; index: number }) {
             {job.tech.map((tech: string) => (
               <span
                 key={tech}
-                className="p-1 text-xs text-muted-foreground rounded-lg bg-accent/45 backdrop-blur-lg border border-dashed border-border group-hover:border-muted-foreground/50 transition-colors duration-500 whitespace-nowrap"
+                className="p-1 max-sm:px-2 text-xs text-muted-foreground rounded-lg bg-accent/45 backdrop-blur-lg border border-dashed border-border group-hover:border-muted-foreground/50 transition-colors duration-500 whitespace-nowrap"
               >
                 {tech}
               </span>
@@ -44,7 +44,7 @@ export default function JobItem({ job, index }: { job: any; index: number }) {
           <div>
             <Collapsible open={open} onOpenChange={setOpen}>
               <CollapsibleTrigger asChild>
-                <button className="group inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors duration-200">
+                <button className="group inline-flex items-center gap-2 max-sm:min-h-11 max-sm:pr-4 text-sm text-muted-foreground hover:text-foreground transition-colors duration-200">
                   <span>Details</span>
                   {open ? (
                     <ChevronsDownUp className="w-4 h-4" />

@@ -7,18 +7,18 @@ import React from "react";
 
 export default function ProjectsList({ projects }: { projects: any[] }) {
   return (
-    <div className="space-y-12 sm:space-y-16">
-      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+    <div className="space-y-8 sm:space-y-16">
+      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 sm:gap-4">
         <h2 className="text-3xl sm:text-4xl font-medium">My Builds</h2>
         <div className="text-sm text-muted-foreground font-mono">SHOWCASE</div>
       </div>
 
-      <div className="space-y-8 sm:space-y-12">
+      <div className="space-y-4 sm:space-y-12">
         {projects.map((project, index) => (
           <Link
             key={index}
             href={`/projects/${project.slug}`}
-            className="group block py-4 mx-auto sm:py-6 border-b border-border rounded-lg hover:border-muted-foreground/30 transition-all duration-700"
+            className="group block py-4 mx-auto sm:py-6 border-b border-border max-sm:rounded-none rounded-lg hover:border-muted-foreground/30 transition-all duration-700"
           >
             <div className="space-y-4">
               <div className="flex items-start justify-between gap-4">
@@ -26,7 +26,7 @@ export default function ProjectsList({ projects }: { projects: any[] }) {
                   <h3 className="text-lg sm:text-xl font-medium group-hover:text-muted-foreground transition-colors duration-700">
                     {project.name}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm text-muted-foreground max-sm:empty:hidden">
                     {project.year}
                   </p>
                 </div>
@@ -49,7 +49,7 @@ export default function ProjectsList({ projects }: { projects: any[] }) {
                 {project.description}
               </p>
 
-              <div className="flex flex-wrap gap-x-2 gap-y-1 pt-2">
+              <div className="flex flex-wrap gap-x-2 gap-y-1 max-sm:gap-y-2 pt-2 max-sm:pb-2">
                 {project.tech.map((tech: string) => (
                   <span
                     key={tech}
@@ -69,7 +69,7 @@ export default function ProjectsList({ projects }: { projects: any[] }) {
           <TooltipTrigger asChild>
             <Link
               href="/projects"
-              className="px-4 py-2 rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center gap-2 bg-accent"
+              className="max-sm:min-h-11 px-4 py-2 rounded-lg hover:border-muted-foreground/50 text-sm transition-all duration-300 hover:shadow-sm flex items-center gap-2 bg-accent"
             >
               All Projects
               <ArrowUpRight className="w-4 h-4" />

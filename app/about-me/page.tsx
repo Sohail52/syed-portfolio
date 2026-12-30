@@ -18,7 +18,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-background text-foreground relative">
       <main
-        className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 py-12"
+        className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 py-6 sm:py-12"
         aria-labelledby="about-heading"
       >
         <a className="sr-only sr-only-focusable" href="#main-content">
@@ -29,7 +29,7 @@ export default function AboutPage() {
         <button
           type="button"
           onClick={() => window.history.back()}
-          className="mb-8 flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+          className="mb-8 max-sm:mb-4 max-sm:min-h-11 max-sm:pr-4 flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
           aria-label="Go back"
         >
           <ChevronLeft className="h-5 w-5" />
@@ -71,7 +71,7 @@ export default function AboutPage() {
         <section id="what-i-do" className="mb-12" aria-labelledby="what-i-do-heading">
           <h2 id="what-i-do-heading" className="text-2xl font-semibold"> What I Do </h2>
           <p className="mt-4 text-muted-foreground leading-relaxed"> I work across the entire development stack, from building user interfaces to designing APIs, databases, and backend services. My focus is on creating scalable applications while continuously exploring system design, cloud technologies, and AI-powered solutions. </p>
-          <ul className="mt-6   grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+          <ul className="mt-6   grid grid-cols-2 gap-3 sm:gap-4 text-sm">
             <li className="p-4 bg-accent/45 backdrop-blur border border-border rounded-lg"> Full-Stack Development </li>
             <li className="p-4 bg-accent/45 backdrop-blur border border-border rounded-lg"> Backend Engineering </li>
             <li className="p-4 bg-accent/45 backdrop-blur border border-border rounded-lg"> API Design & Development </li>

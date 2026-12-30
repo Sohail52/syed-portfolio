@@ -32,11 +32,11 @@ export default function BlogPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 py-20 sm:py-32">
-          <div className="flex items-center justify-between mb-16">
+        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 pt-6 pb-16 sm:py-32">
+          <div className="flex items-center justify-between mb-8 sm:mb-16">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="inline-flex items-center gap-2 max-sm:min-h-11 text-muted-foreground hover:text-foreground transition-colors duration-300"
             >
               <ChevronLeft className="w-5 h-5" />
               Back to portfolio
@@ -44,7 +44,7 @@ export default function BlogPage() {
             <ThemeToggle />
           </div>
 
-          <div className="space-y-12 sm:space-y-16">
+          <div className="space-y-6 sm:space-y-16">
             {/* Header */}
             <div className="space-y-4">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light">
@@ -57,7 +57,7 @@ export default function BlogPage() {
             </div>
 
             {/* Blog Posts List */}
-            <div className="space-y-12">
+            <div className="max-sm:space-y-0 space-y-12">
               {sortedPosts.map((post) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`}>
                   <article className="group border-b border-border py-6 cursor-pointer">

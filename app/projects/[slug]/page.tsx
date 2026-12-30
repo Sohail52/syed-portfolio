@@ -48,11 +48,11 @@ export default function ProjectPage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
 
-        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 py-20 sm:py-32">
+        <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-16 pt-6 pb-16 sm:py-32">
           <div className="flex items-center justify-between mb-8">
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="inline-flex items-center gap-2 max-sm:min-h-11 text-muted-foreground hover:text-foreground transition-colors duration-300"
             >
               <svg
                 className="w-4 h-4"
@@ -79,7 +79,7 @@ export default function ProjectPage({
                 <div className="text-sm text-muted-foreground font-mono">
                   {project.year}
                 </div>
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light">
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-light">
                   {project.name}
                 </h1>
                 <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl leading-relaxed">
@@ -91,7 +91,7 @@ export default function ProjectPage({
                   {project.link && (
                     <Link
                       href={project.link}
-                      className="bg-foreground text-background inline-flex items-center gap-2 px-6 py-3 border border-muted-foreground/30 rounded-lg hover:border-muted-foreground/50 transition-colors duration-300"
+                      className="bg-foreground text-background inline-flex items-center max-sm:justify-center gap-2 px-6 py-3 border border-muted-foreground/30 rounded-lg hover:border-muted-foreground/50 transition-colors duration-300"
                     >
                       Live Project
                       <svg
@@ -114,7 +114,7 @@ export default function ProjectPage({
                     <Link
                       href={project.github}
                       target="_blank"
-                      className="inline-flex bg-accent/45 backdrop-blur-lg items-center gap-2 px-6 py-3 border border-muted-foreground/30 rounded-lg hover:border-muted-foreground/50 transition-colors duration-300"
+                      className="inline-flex bg-accent/45 backdrop-blur-lg items-center max-sm:justify-center gap-2 px-6 py-3 border border-muted-foreground/30 rounded-lg hover:border-muted-foreground/50 transition-colors duration-300"
                     >
                       Source Code
                       <Github className="w-4 h-4" />
@@ -122,7 +122,7 @@ export default function ProjectPage({
                   )}
                 </div>
                 {/* Technology Stack */}
-                <div className="space-y-4">
+                <div className="space-y-4 max-sm:pt-6">
                   <h2 className="text-2xl font-light">Technology Stack</h2>
                   <div className="flex flex-wrap gap-2">
                     {project.tech.map((tech) => (
@@ -140,7 +140,7 @@ export default function ProjectPage({
 
             {/* Project Image */}
             {project.image && (
-              <div className="w-full h-96 bg-muted rounded-lg overflow-hidden">
+              <div className="w-full h-56 sm:h-96 bg-muted rounded-lg overflow-hidden">
                 <Image
                   src={project.image || "/placeholder.svg"}
                   alt={project.name}
@@ -156,7 +156,7 @@ export default function ProjectPage({
               <div className="space-y-4">
                 <h2 className="text-2xl font-light">Overview</h2>
                 {/* Enhanced Long Description */}
-                <div className="space-y-16">
+                <div className="space-y-8 sm:space-y-16">
                   {parseLongDescription(project.longDescription || "").map(
                     (section, index) => (
                       <div key={index} className="space-y-6">
@@ -192,7 +192,7 @@ export default function ProjectPage({
                           parseLongDescription(project.longDescription || "")
                             .length -
                             1 && (
-                          <div className="h-px w-full bg-border/50 my-10"></div>
+                          <div className="h-px w-full bg-border/50 my-8 sm:my-10"></div>
                         )}
                       </div>
                     )
