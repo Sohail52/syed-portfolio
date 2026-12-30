@@ -106,7 +106,7 @@ export default function Home() {
   ];
 
   const socials = [
-    { name: "GitHub", handle: "@Sohail52", url: "#" },
+    { name: "GitHub", handle: "@Sohail52", url: "https://github.com/Sohail52" },
     {
       name: "X (Formerly Twitter)",
       handle: "@syedsohail",
