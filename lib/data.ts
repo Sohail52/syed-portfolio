@@ -57,8 +57,76 @@ NexTask is a full-stack project management platform that helps users organize pr
     link: "https://nex-task-phi.vercel.app/",
     github: "https://github.com/Sohail52/NexTask",
     year: "2025",
-  }
-  ,
+  },
+  {
+    slug: "twiggy-genie",
+    name: "Twiggy Genie - AI Food Ordering Assistant over MCP",
+    description:
+      "An AI food-ordering assistant that finds dishes, fills the cart, and places orders after confirmation, from its own chat or any AI assistant over MCP.",
+    longDescription: `
+**About**
+Twiggy Genie lets users order food by chatting, either with Genie, its built-in assistant, or from any MCP-compatible assistant such as Claude or Cursor. Both use the same MCP server, so the same safety rules apply everywhere.
+
+**Key Features**
+- Chat that searches dishes, manages the cart, and tracks orders live.
+- MCP server with eight tools, from restaurant search to order cancellation.
+- Allergen, diet, and budget rules enforced in code rather than by the model.
+- Voice input with spoken replies, Hinglish support, and suggestions based on past orders.
+
+**Technical Highlights**
+- Built with Next.js, TypeScript, PostgreSQL, and Drizzle ORM.
+- Integrated Google Gemini through the AI SDK, with a second model as fallback.
+- Designed a confirmation step where orders need a single-use, expiring id stored in the database.
+- Evaluated on 50 full conversations against the live site: 49 completed, with zero constraint violations.
+`,
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "MCP",
+      "AI SDK",
+      "Google Gemini",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Tailwind CSS",
+    ],
+    link: "https://twiggy-genie-opal-mu.vercel.app",
+    github: "https://github.com/Sohail52/twiggy-genie",
+    year: "2026",
+  },
+  {
+    slug: "bola-vs-likha",
+    name: "Bola vs Likha - Insurance Promise Checker",
+    description:
+      "A web app that compares what an insurance agent said with what the policy paper says, in 11 languages, before the buyer pays or signs.",
+    longDescription: `
+**About**
+Bola vs Likha (said vs written) helps life insurance buyers check an agent's spoken promises against the policy document. Built for the Sarvam Year-End Hackathon, it shows each promise beside the policy line that supports or contradicts it.
+
+**Key Features**
+- Speak the agent's promise, then photograph the policy or add a PDF.
+- Each promise is marked as matching, not matching, not clear, or not found, with the policy line and page it came from.
+- Results in 11 languages, with read-aloud support.
+- Suggested questions for the agent and a downloadable PDF report.
+
+**Technical Highlights**
+- Built with JavaScript and Node.js serverless functions on Vercel.
+- Integrated Sarvam AI for speech-to-text, document reading, translation, and text-to-speech.
+- Combined language model reading with tested code that decides the verdicts.
+- Checked every cited line against a second full-text read of the page.
+- Enforced usage limits with counts stored in Neon Postgres.
+`,
+    tech: [
+      "JavaScript",
+      "Node.js",
+      "Sarvam AI",
+      "PostgreSQL",
+      "Vercel Functions",
+      "PDFKit",
+    ],
+    link: "https://bola-vs-likha.vercel.app",
+    github: "https://github.com/Sohail52/bola-vs-likha",
+    year: "2026",
+  },
   {
     slug: "masync-ai",
     name: "MasyncAI - AI-Powered Website Generation Platform",

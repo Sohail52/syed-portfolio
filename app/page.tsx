@@ -54,37 +54,34 @@ export default function Home() {
       slug: "nextask",
     },
     {
-      name: "MasyncAI",
+      name: "Twiggy Genie",
       description:
-        "A full-stack AI-powered platform that generates complete websites from natural language prompts with live previews, code editing, and source code export.",
-      tech: [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Express.js",
-        "Google Gemini",
-        "StackBlitz WebContainer"
-      ],
-      link: "https://masync-ai.vercel.app",
-      slug: "masync-ai",
-    },
-    {
-      name: "Valeo",
-      description:
-        "A web-based price tracking platform that monitors Amazon products and sends automated email alerts when prices drop. Features web scraping, scheduled price checks, and real-time product tracking.",
+        "An AI food-ordering assistant that finds dishes, fills the cart, and places the order after you confirm. Works through its own chat or any AI assistant over MCP, with allergen, diet, and budget rules enforced in code.",
       tech: [
         "Next.js",
         "TypeScript",
-        "BrightData",
-        "Cheerio",
-        "Cron Jobs",
-        "Nodemailer",
+        "MCP",
+        "AI SDK",
+        "Google Gemini",
+        "PostgreSQL",
       ],
-      link: "https://valeo-roan.vercel.app",
-      slug: "amazon-price-tracking-platform",
+      link: "https://twiggy-genie-opal-mu.vercel.app",
+      slug: "twiggy-genie",
     },
-
-
+    {
+      name: "Bola vs Likha",
+      description:
+        "A web app that checks what an insurance agent said against what the policy paper says. Speak the promise, photograph the policy, and see what doesn't match, with the exact policy line, in 11 languages.",
+      tech: [
+        "JavaScript",
+        "Node.js",
+        "Sarvam AI",
+        "PostgreSQL",
+        "Vercel Functions",
+      ],
+      link: "https://bola-vs-likha.vercel.app",
+      slug: "bola-vs-likha",
+    },
   ];
 
   const thoughts = [
