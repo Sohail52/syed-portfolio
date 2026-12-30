@@ -10,7 +10,7 @@ export default function HeaderIntro() {
       <div className="lg:col-span-3 space-y-6 sm:space-y-8">
         <div className="space-y-3 sm:space-y-2">
           <div className="text-sm text-muted-foreground font-mono tracking-wider">
-            SOFTWARE DEVELOPER / {new Date().getFullYear()}
+            SOFTWARE DEVELOPER / {Math.max(2027, new Date().getFullYear())}
           </div>
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight">
             Syed <span className="text-muted-foreground">Sohail</span>
